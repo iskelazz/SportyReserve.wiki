@@ -1,5 +1,6 @@
 **Consideraciones:**
-Si el usuario es el anfitrión, al cancelar la reserva se borra a todos los usuarios ya inscritos, si no lo es, solo se le elimina a él de la reserva.
+ * Si el usuario es el anfitrión, al cancelar la reserva se borra a todos los usuarios ya inscritos, si no lo es, solo se le elimina a él de la reserva.  
+ * El caso de **Cancelar participación** es el mismo.
 
 **Requisitos previos:**
  * Estar "logeado" en el sistema.
