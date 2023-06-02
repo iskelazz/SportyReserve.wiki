@@ -75,4 +75,3 @@ A mayores, tenemos a vuestra disposición un enlace con un contenido que funcion
 ### Mis reservas:  [??](https://github.com/iskelazz/SportyReserve/wiki/mis_reservas)
 > Los usuarios tendrán la posibilidad de mirar el estado de sus reservas, asi como
 > las reservas de las que son anfitriones para gestionarlas.
-z
