@@ -5,21 +5,21 @@
 > dicha clave. Además, tendrá que Configurar reserva
 
 ### Configurar reserva:  
->El anfitrión, y solo él, puede cambiar las condiciones y peculiaridades de una
->reserva concreta  
+> El anfitrión, y solo él, puede cambiar las condiciones y peculiaridades de una
+> reserva concreta  
 
 ### Reservas públicas:  
 > Permiten la inclusión de cualquier usuario de la app  
-> 
+
 ### Reservas privadas:  
 > Requieren una contraseña concreta para poder unirse a ellas  
-> 
+
 ### Cancelar reserva:  
 > La reserva aún no ha tenido lugar ni está teniéndolo. Un anfitrión puede can-
-> celar cualquier reserva que tenga, si esta es una reserva abierta, pasa X y si es
-> cerrada, se expulsa a todos los usuarios y se cancela la reserva, quedando la
+> celar cualquier reserva que tenga, si esta es una reserva pública, pasa X y si es
+> privada, se expulsa a todos los usuarios y se cancela la reserva, quedando la
 > pista libre.  
-> 
+
 ### Cancelar participación:  
 > Cualquier participante podrá cancelar su participación en cualquier reserva (si
 > no es, además, anfitrión de la misma), siempre y cuando esta ni tuvo lugar ni
@@ -30,46 +30,45 @@
 > con las limitaciones existentes  
 
 ### Filtrar reservas:  
-> Para reducir el número de reservas que se le mostrará al usuario, se les permi-
-> tirá elegir las características que han de reunir las mismas, para aparecer en
+> Para reducir el número de reservas que se le mostrará al usuario, se les permitirá
+> elegir las características que han de reunir las mismas, para aparecer en
 > ese “listado” en específico  
 
 ### ~~Servicio de mensajería:~~  
 > Los usuarios pueden hablar entre sí a través de él, muy útil sobretodo si se
 > añaden personas desconocidas a la reserva pública.  
-> 
+
 ### Transferir liderazgo:  
 > El anfitrión cede su rol a otro participante.  
-> 
+
 ### Iniciar sesión:  
 > Los usuarios no autenticados se logean en el sistema para tener acceso a sus
-> reservas
->   
->   
+> reservas  
+
 ### ~~Solicitar entrenador personal:~~  
 > El anfitrión de una reserva puede solicitar un entrenador personal si hay alguno
 > disponible para esa franja horaria. (No aparecerá la opción si o bien no hay
 > ninguno disponible para ese momento o en ningún momento porque la empresa
 > no ofrece ese servicio)  
-> 
+
 ### Configuración de usuario:  
 > Cualquier usuario autenticado puede acceder a su información y a sus datos y
 > modificarlos a voluntad.  
-> 
+
 ### Envío de notificaciones:  
 > Los usuarios serán notificados de los eventos que están apunto de comenzar y
 > a los que confirmaron su asistencia.  
-> 
+
 ### About:  
 > Identificar el proyecto, con nuestros datos y el enlace a la wiki del proyecto.  
-> 
+
 ### Registrar Usuario:  
 > Los nuevos usuarios podrán usar "sportyReserve" completando un formulario de
 > registro.  
-> 
+
 ### Añadir Avatar:  
 > Los usuarios podrán añadir un avatar propio a su imagen personal.  
-> 
+
 ### Mis reservas:  
 > Los usuarios tendrán la posibilidad de mirar el estado de sus reservas, asi como
 > las reservas de las que son anfitriones para gestionarlas.
