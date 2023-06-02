@@ -1,4 +1,7 @@
-### Reservar:  
+A continuación, presentamos un listado de todas las funcionalidades que la App es capaz de realizar, estando tachadas las que todavía no se han implementado.  
+A mayores, tenemos a vuestra disposición un enlace con un contenido que funciona a modo de tutorial para poder utilizar la app según caso de uso:  
+
+### Reservar:  [??](https://github.com/iskelazz/SportyReserve/wiki/Funcionalidades/Reservar)
 > El usuario quiere reservar una pista concreta, se le planteará si quiere que esta
 > sea pública o privada. En el caso de ser privada, se le pedirá que introduzca
 > una contraseña de acceso para que solo pueda unirse a la reserva quien conozca
