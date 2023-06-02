@@ -23,7 +23,7 @@ A mayores, tenemos a vuestra disposición un enlace con un contenido que funcion
 > privada, se expulsa a todos los usuarios y se cancela la reserva, quedando la
 > pista libre.  
 
-### Cancelar participación:  [??](https://github.com/iskelazz/SportyReserve/wiki/cancelar_participacion)
+### Cancelar participación:  [??](https://github.com/iskelazz/SportyReserve/wiki/cancelar_reserva)
 > Cualquier participante podrá cancelar su participación en cualquier reserva (si
 > no es, además, anfitrión de la misma), siempre y cuando esta ni tuvo lugar ni
 > está teniendo lugar  
