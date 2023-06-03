@@ -44,7 +44,7 @@ A mayores, tenemos a vuestra disposición un enlace con un contenido que funcion
 ### Transferir liderazgo:  [??](https://github.com/iskelazz/SportyReserve/wiki/transf_liderazgo)
 > El anfitrión cede su rol a otro participante.  
 
-### Iniciar sesión:  [??](https://github.com/iskelazz/SportyReserve/wiki/login)
+### Iniciar sesión:  
 > Los usuarios no autenticados se logean en el sistema para tener acceso a sus
 > reservas  
 
