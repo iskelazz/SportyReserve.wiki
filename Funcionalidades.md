@@ -1,4 +1,4 @@
-[Inicio] (https://github.com/iskelazz/SportyReserve/wiki)  
+[Inicio](https://github.com/iskelazz/SportyReserve/wiki)  
 ***
 A continuación, presentamos un listado de todas las funcionalidades que la App es capaz de realizar, estando tachadas las que todavía no se han implementado.  
 A mayores, tenemos a vuestra disposición un enlace con un contenido que funciona a modo de tutorial para poder utilizar la app según caso de uso:  
