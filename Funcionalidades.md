@@ -62,8 +62,8 @@ A mayores, tenemos a vuestra disposición un enlace con un contenido que funcion
 > Los usuarios serán notificados de los eventos que están apunto de comenzar y
 > a los que confirmaron su asistencia.  
 
-### About:  [??](https://github.com/iskelazz/SportyReserve/wiki/Reservar)
-> Identificar el proyecto, con nuestros datos y el enlace a la wiki del proyecto.  
+### About:  [??](https://github.com/iskelazz/SportyReserve/wiki/About)
+> Identificar el proyecto, con nuestros datos y el enlace a esta misma wiki.  
 
 ### Registrar Usuario:  [??](https://github.com/iskelazz/SportyReserve/wiki/registrar_usuario)
 > Los nuevos usuarios podrán usar "sportyReserve" completando un formulario de
